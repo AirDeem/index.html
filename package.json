@@ -1,0 +1,9 @@
+{
+  "name": "research-portfolio",
+  "version": "1.0.0",
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  }
+}
+4.  **Vercel Re-Deploy:** Go to Vercel, it should see these two files and deploy instantly. Because everything is now inside `index.html`, there are **no more module errors**.
